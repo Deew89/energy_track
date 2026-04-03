@@ -1,0 +1,70 @@
+Product Requirements Document (PRD
+
+App Name (Tentative): EnergyTrack
+
+Purpose:
+To help users track and manage their electricity usage at home, providing insights into daily, weekly, and monthly consumption, and helping users make informed decisions about appliances based on cost and usage.
+
+1. Objectives
+Enable users to track electricity usage of household items accurately.
+Provide real-time cost estimates based on electricity rates in Ghana.
+Allow users to make informed decisions about acquiring new appliances.
+Offer insights into usage patterns for energy saving.
+2. Target Users
+Homeowners and tenants in Ghana
+People looking to manage electricity bills
+Users interested in energy conservation
+3. Key Features
+3.1 Appliance Tracking
+Users can list all household items.
+Categorize items based on usage patterns:
+24/7 devices (e.g., fridge, router)
+Daily use (e.g., AC, chargers)
+Weekly or monthly use (e.g., washing machines, ovens)
+Users can estimate duration of use for each item.
+Option to check online/device specs for exact energy consumption.
+3.2 Electricity Cost Integration
+Link energy usage to current electricity rates in Ghana (per kWh).
+Show estimated daily, weekly, and monthly cost per device.
+Provide total household electricity cost summary.
+3.3 Decision Support
+Allow users to simulate adding a new appliance.
+App calculates expected additional cost based on usage.
+Provide recommendations on energy efficiency and cost-effectiveness.
+3.4 Reporting & Visualization
+Dashboards showing:
+Daily, weekly, monthly usage per device and total
+Cost breakdown per device
+Trends over time
+Graphs, charts, and simple tables for easy understanding.
+3.5 User Experience
+Easy setup wizard to add household items
+Quick input options for daily or irregular usage
+Friendly notifications for high-energy usage alerts
+Option to export data (CSV/PDF) for personal tracking
+4. Functional Requirements
+User Authentication: Optional login or guest mode
+Appliance Database: Include common appliance types and power ratings
+Manual Input: Users can add custom appliances and usage durations
+Cost Calculation: Formula: Cost = Power (kW) × Usage Hours × Rate per kWh
+Data Persistence: Store user entries and calculations for trends
+Recommendations Engine: Suggests energy-saving actions
+5. Non-Functional Requirements
+Platform: Android and iOS
+Performance: Real-time calculations for up to 50 appliances
+Offline Capability: Users can track without internet; sync when online
+Security: Protect user data and appliance history
+6. Assumptions
+Users know the appliances they own
+Users can estimate usage durations, with app assistance
+Electricity rates in Ghana are provided and updated periodically
+7. Future Enhancements
+Integration with smart meters for automatic tracking
+Push notifications for energy-saving tips
+AI suggestions for optimizing electricity use per household
+Gamification to encourage energy-saving habits
+8. Success Metrics
+Number of active users tracking electricity usage
+Average reduction in estimated electricity cost per user
+Frequency of usage input (daily, weekly, monthly)
+User engagement with recommendations
